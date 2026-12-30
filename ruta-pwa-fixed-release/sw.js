@@ -1,5 +1,5 @@
-const CACHE = "ruta-idiomas-v20";
-const ASSETS = ["./", "./manifest.json", "./icon.svg", "./privacidad.html"];
+const CACHE = "ruta-idiomas-v21";
+const ASSETS = ["./", "./manifest.json", "./icon.svg", "./privacidad.html", "./ruta-expansion-fr-it.js"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

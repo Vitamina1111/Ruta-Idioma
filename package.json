@@ -6,10 +6,16 @@
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
-    "build": "node --check server.mjs && node --check ruta-worker.mjs",
-    "lint": "node --check server.mjs && node --check ruta-worker.mjs"
+    "build": "node --check server.mjs && node --check ruta-worker.mjs && node --check ruta-pwa-fixed-release/ruta-expansion-fr-it.js",
+    "lint": "node --check server.mjs && node --check ruta-worker.mjs && node --check ruta-pwa-fixed-release/ruta-expansion-fr-it.js",
+    "cap:sync": "npx cap sync android",
+    "cap:open:android": "npx cap open android"
   },
   "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@google/genai": "^3.12.0",
     "express": "^5.3.0"
   }
 }
